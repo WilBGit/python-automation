@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "language": "Python",
+  "repository": "WilBGit/python-automation",
+  "duplicate_policy": "Reject duplicate ids, slugs, normalized titles, normalized purposes, script paths, and SHA-256 hashes.",
+  "entries": [
+    {
+      "id": "py-20261130-001",
+      "slug": "deduplicate-downloads",
+      "title": "Find and quarantine duplicate downloads",
+      "purpose": "Find duplicate files by size and SHA-256 and move extra copies to a review folder only when explicitly requested",
+      "script": "scripts/deduplicate-downloads.py",
+      "created_at": "2026-11-30",
+      "tags": ["files", "hashing", "deduplication", "safe-cleanup"],
+      "sha256": "024d07fab4f24165e05be0f47f7f955fd7c817fc742d46892fe6130426156f23"
+    }
+  ]
+}
