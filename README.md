@@ -9,13 +9,19 @@ Practical Python automation scripts, one useful addition per day.
 * Run `python3 tools/validate_catalog.py` before committing.
 * Scripts that change files or system state must default to dry-run behavior.
 
-## Current script
+## Scripts
 
 `deduplicate-downloads.py` finds duplicate files by size and SHA-256 hash. It reports changes by default and only moves duplicates when `--apply` is supplied.
 
 ```bash
 python3 ./scripts/deduplicate-downloads.py ~/Downloads
 python3 ./scripts/deduplicate-downloads.py ~/Downloads --apply
+```
+
+`audit-local-git-repositories.py` reports local branch, working-tree, and upstream status without fetching or modifying repositories.
+
+```bash
+python3 ./scripts/audit-local-git-repositories.py ./repo-one ./repo-two --timeout 5
 ```
 
 ## Catalog
