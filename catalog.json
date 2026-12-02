@@ -24,6 +24,17 @@
       "tags": ["git", "developer", "reporting", "repository"],
       "dedupe_key": "local-git-health-audit",
       "sha256": "2d1ca6d44bb6eb39ed6fa844ab2cb52fc02755b8fb46424b8d535dd10cc10347"
+    },
+    {
+      "id": "py-20261202-001",
+      "slug": "find-broken-symbolic-links",
+      "title": "Find broken symbolic links",
+      "purpose": "Scan a directory tree for dangling symbolic links and report their targets without modifying files",
+      "script": "scripts/find-broken-symbolic-links.py",
+      "created_at": "2026-12-02",
+      "tags": ["files", "symlinks", "diagnostics", "reporting"],
+      "dedupe_key": "dangling-symlink-scan",
+      "sha256": "bef59f497f1001e02faf431dea91f1fbd74390ad8c0dfa144ad7152b2973b8bc"
     }
   ]
 }

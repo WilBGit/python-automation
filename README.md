@@ -24,6 +24,12 @@ python3 ./scripts/deduplicate-downloads.py ~/Downloads --apply
 python3 ./scripts/audit-local-git-repositories.py ./repo-one ./repo-two --timeout 5
 ```
 
+`find-broken-symbolic-links.py` scans a directory tree for dangling symbolic links and reports their targets without changing files.
+
+```bash
+python3 ./scripts/find-broken-symbolic-links.py ./project
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
