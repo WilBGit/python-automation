@@ -30,6 +30,12 @@ python3 ./scripts/audit-local-git-repositories.py ./repo-one ./repo-two --timeou
 python3 ./scripts/find-broken-symbolic-links.py ./project
 ```
 
+`summarize-directory-storage.py` reports file counts and byte totals grouped by extension, plus the largest files, without following symlinks or modifying the directory.
+
+```bash
+python3 ./scripts/summarize-directory-storage.py ./project --top 20
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

@@ -35,6 +35,17 @@
       "tags": ["files", "symlinks", "diagnostics", "reporting"],
       "dedupe_key": "dangling-symlink-scan",
       "sha256": "bef59f497f1001e02faf431dea91f1fbd74390ad8c0dfa144ad7152b2973b8bc"
+    },
+    {
+      "id": "py-20261203-001",
+      "slug": "summarize-directory-storage",
+      "title": "Summarize directory storage by extension",
+      "purpose": "Scan a directory without following symlinks and report file counts and byte totals grouped by extension plus the largest files",
+      "script": "scripts/summarize-directory-storage.py",
+      "created_at": "2026-12-03",
+      "tags": ["files", "storage", "inventory", "reporting"],
+      "dedupe_key": "directory-storage-summary",
+      "sha256": "6b8e60bf3f26ecd7b4d1e8c88ad79455c8e56f4cbfc6328c962c7f39936c606f"
     }
   ]
 }
