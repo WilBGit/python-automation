@@ -46,6 +46,17 @@
       "tags": ["files", "storage", "inventory", "reporting"],
       "dedupe_key": "directory-storage-summary",
       "sha256": "6b8e60bf3f26ecd7b4d1e8c88ad79455c8e56f4cbfc6328c962c7f39936c606f"
+    },
+    {
+      "id": "py-20261204-001",
+      "slug": "audit-environment-variables",
+      "title": "Audit environment variables against a template",
+      "purpose": "Compare required environment variable names with a .env-style template without exposing variable values",
+      "script": "scripts/audit-environment-variables.py",
+      "created_at": "2026-12-04",
+      "tags": ["environment", "configuration", "developer", "diagnostics"],
+      "dedupe_key": "environment-variable-template-audit",
+      "sha256": "6303ba39de924e8d1fc412bf6879c5a01e819bfe90ee2395d1718131791b2349"
     }
   ]
 }

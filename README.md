@@ -36,6 +36,12 @@ python3 ./scripts/find-broken-symbolic-links.py ./project
 python3 ./scripts/summarize-directory-storage.py ./project --top 20
 ```
 
+`audit-environment-variables.py` checks the names of required variables against a `.env`-style template without printing any variable values.
+
+```bash
+python3 ./scripts/audit-environment-variables.py ./config/.env.example
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
