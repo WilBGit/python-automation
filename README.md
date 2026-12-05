@@ -42,6 +42,12 @@ python3 ./scripts/summarize-directory-storage.py ./project --top 20
 python3 ./scripts/audit-environment-variables.py ./config/.env.example
 ```
 
+`audit-file-permissions.py` reports files and directories with group or everyone write permission without changing them. It reports available mode bits and does not evaluate Windows ACLs.
+
+```bash
+python3 ./scripts/audit-file-permissions.py ./project --top 100
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

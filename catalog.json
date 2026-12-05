@@ -57,6 +57,17 @@
       "tags": ["environment", "configuration", "developer", "diagnostics"],
       "dedupe_key": "environment-variable-template-audit",
       "sha256": "6303ba39de924e8d1fc412bf6879c5a01e819bfe90ee2395d1718131791b2349"
+    },
+    {
+      "id": "py-20261205-001",
+      "slug": "audit-file-permissions",
+      "title": "Audit file permissions",
+      "purpose": "Scan a directory tree without following symlinks and report files and directories writable by group or everyone without modifying them",
+      "script": "scripts/audit-file-permissions.py",
+      "created_at": "2026-12-05",
+      "tags": ["files", "permissions", "security", "diagnostics"],
+      "dedupe_key": "group-other-writable-permission-audit",
+      "sha256": "fee1e95326fe16c826c17d7907becc02e12503038dcb75012f4eb61e45679184"
     }
   ]
 }
