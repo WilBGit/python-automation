@@ -48,6 +48,12 @@ python3 ./scripts/audit-environment-variables.py ./config/.env.example
 python3 ./scripts/audit-file-permissions.py ./project --top 100
 ```
 
+`compare-json-configurations.py` compares two JSON documents by structural path, reports added, removed, and changed types, and omits values so configuration secrets are not printed. It returns exit code 1 when differences are found.
+
+```bash
+python3 ./scripts/compare-json-configurations.py ./config.previous.json ./config.current.json
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

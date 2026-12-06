@@ -68,6 +68,17 @@
       "tags": ["files", "permissions", "security", "diagnostics"],
       "dedupe_key": "group-other-writable-permission-audit",
       "sha256": "fee1e95326fe16c826c17d7907becc02e12503038dcb75012f4eb61e45679184"
+    },
+    {
+      "id": "py-20261206-001",
+      "slug": "compare-json-configurations",
+      "title": "Compare JSON configuration files",
+      "purpose": "Compare two JSON documents by structural paths and report added, removed, and changed types without emitting configuration values",
+      "script": "scripts/compare-json-configurations.py",
+      "created_at": "2026-12-06",
+      "tags": ["json", "configuration", "developer", "diagnostics"],
+      "dedupe_key": "json-configuration-structural-diff",
+      "sha256": "5daf3a1aa35016953117ef07197f557614cdeff807a0d5cf7cf73462200acede"
     }
   ]
 }
