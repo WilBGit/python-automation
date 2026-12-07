@@ -79,6 +79,17 @@
       "tags": ["json", "configuration", "developer", "diagnostics"],
       "dedupe_key": "json-configuration-structural-diff",
       "sha256": "5daf3a1aa35016953117ef07197f557614cdeff807a0d5cf7cf73462200acede"
+    },
+    {
+      "id": "py-20261207-001",
+      "slug": "audit-zip-archives",
+      "title": "Audit ZIP archive safety",
+      "purpose": "Inspect ZIP central-directory metadata for unsafe paths, duplicate entries, encryption, and suspicious extraction sizes without reading or extracting archive contents",
+      "script": "scripts/audit-zip-archives.py",
+      "created_at": "2026-12-07",
+      "tags": ["zip", "archives", "security", "files"],
+      "dedupe_key": "zip-archive-safety-audit",
+      "sha256": "05a181250796f96d2260536d4c42758137c664959e8b970efd56a01b94cad224"
     }
   ]
 }

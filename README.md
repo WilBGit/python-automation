@@ -54,6 +54,12 @@ python3 ./scripts/audit-file-permissions.py ./project --top 100
 python3 ./scripts/compare-json-configurations.py ./config.previous.json ./config.current.json
 ```
 
+`audit-zip-archives.py` inspects ZIP metadata for unsafe paths, duplicate entry names, encrypted entries, excessive declared size, and high compression ratios. It never reads or extracts archive contents and returns exit code 1 when findings are present.
+
+```bash
+python3 ./scripts/audit-zip-archives.py ./incoming --max-ratio 100
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
