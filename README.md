@@ -60,6 +60,12 @@ python3 ./scripts/compare-json-configurations.py ./config.previous.json ./config
 python3 ./scripts/audit-zip-archives.py ./incoming --max-ratio 100
 ```
 
+`audit-sqlite-database-schema.py` inspects SQLite tables, views, columns, indexes, and optional row counts through a read-only connection. It never emits table values or changes the database.
+
+```bash
+python3 ./scripts/audit-sqlite-database-schema.py ./app.sqlite --include-row-counts
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

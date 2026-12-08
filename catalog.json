@@ -90,6 +90,17 @@
       "tags": ["zip", "archives", "security", "files"],
       "dedupe_key": "zip-archive-safety-audit",
       "sha256": "05a181250796f96d2260536d4c42758137c664959e8b970efd56a01b94cad224"
+    },
+    {
+      "id": "py-20261208-001",
+      "slug": "audit-sqlite-database-schema",
+      "title": "Audit SQLite database schema",
+      "purpose": "Inspect SQLite tables, views, columns, indexes, and optional row counts through a read-only connection without emitting table values or changing the database",
+      "script": "scripts/audit-sqlite-database-schema.py",
+      "created_at": "2026-12-08",
+      "tags": ["sqlite", "database", "schema", "diagnostics"],
+      "dedupe_key": "sqlite-schema-audit",
+      "sha256": "128e8a305b61177bed8532b969b19b4f3a3720a9ee8caeebf2e55381e5c5609d"
     }
   ]
 }
