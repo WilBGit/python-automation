@@ -101,6 +101,17 @@
       "tags": ["sqlite", "database", "schema", "diagnostics"],
       "dedupe_key": "sqlite-schema-audit",
       "sha256": "128e8a305b61177bed8532b969b19b4f3a3720a9ee8caeebf2e55381e5c5609d"
+    },
+    {
+      "id": "py-20261209-001",
+      "slug": "audit-markdown-links",
+      "title": "Audit Markdown links",
+      "purpose": "Check local Markdown link targets and heading anchors without making network requests or modifying files",
+      "script": "scripts/audit-markdown-links.py",
+      "created_at": "2026-12-09",
+      "tags": ["markdown", "links", "documentation", "developer", "validation"],
+      "dedupe_key": "markdown-local-link-audit",
+      "sha256": "1fe54250db3d490f867c50144c057ba7a882f0f10bc8c863678ac3fbccc09d84"
     }
   ]
 }

@@ -66,6 +66,12 @@ python3 ./scripts/audit-zip-archives.py ./incoming --max-ratio 100
 python3 ./scripts/audit-sqlite-database-schema.py ./app.sqlite --include-row-counts
 ```
 
+`audit-markdown-links.py` checks local Markdown targets and heading anchors without making network requests. External links are counted but not fetched.
+
+```bash
+python3 ./scripts/audit-markdown-links.py ./docs --max-files 500 --timeout 30
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
