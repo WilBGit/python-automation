@@ -72,6 +72,12 @@ python3 ./scripts/audit-sqlite-database-schema.py ./app.sqlite --include-row-cou
 python3 ./scripts/audit-markdown-links.py ./docs --max-files 500 --timeout 30
 ```
 
+`scan-text-secrets.py` scans bounded UTF-8 text files for common secret-like patterns and reports only paths, line numbers, and detector names. It never emits matched values and never modifies files.
+
+```bash
+python3 ./scripts/scan-text-secrets.py ./project --max-files 500 --timeout 30
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
