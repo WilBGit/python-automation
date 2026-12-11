@@ -78,6 +78,12 @@ python3 ./scripts/audit-markdown-links.py ./docs --max-files 500 --timeout 30
 python3 ./scripts/scan-text-secrets.py ./project --max-files 500 --timeout 30
 ```
 
+`audit-json-duplicate-keys.py` parses bounded JSON files and reports repeated object keys without emitting JSON values or modifying files. It returns exit code 1 when duplicate keys or other scan errors are found.
+
+```bash
+python3 ./scripts/audit-json-duplicate-keys.py ./config --max-files 500 --timeout 30
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

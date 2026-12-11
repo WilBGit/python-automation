@@ -123,6 +123,17 @@
       "tags": ["security", "secrets", "files", "scanning", "diagnostics"],
       "dedupe_key": "text-secret-pattern-scan",
       "sha256": "92360e4f189e28770dcf194b43cdda3aade3d3158d89438cc751a3bf26560967"
+    },
+    {
+      "id": "py-20261211-001",
+      "slug": "audit-json-duplicate-keys",
+      "title": "Detect duplicate JSON object keys",
+      "purpose": "Parse bounded JSON files and report repeated object keys without emitting JSON values or modifying files",
+      "script": "scripts/audit-json-duplicate-keys.py",
+      "created_at": "2026-12-11",
+      "tags": ["json", "validation", "data-quality", "configuration", "diagnostics"],
+      "dedupe_key": "json-duplicate-key-audit",
+      "sha256": "83a3536a052fb102db19dda6c17e6345095177f92cb92b664385b2e7fb1ae611"
     }
   ]
 }
