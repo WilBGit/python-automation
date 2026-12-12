@@ -84,6 +84,12 @@ python3 ./scripts/scan-text-secrets.py ./project --max-files 500 --timeout 30
 python3 ./scripts/audit-json-duplicate-keys.py ./config --max-files 500 --timeout 30
 ```
 
+`audit-text-file-encoding.py` scans bounded text files for invalid UTF-8, non-UTF-8 encodings, binary-like content, and mixed line endings without emitting file contents or modifying files.
+
+```bash
+python3 ./scripts/audit-text-file-encoding.py ./project --max-files 500 --timeout 30
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

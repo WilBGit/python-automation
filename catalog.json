@@ -134,6 +134,17 @@
       "tags": ["json", "validation", "data-quality", "configuration", "diagnostics"],
       "dedupe_key": "json-duplicate-key-audit",
       "sha256": "83a3536a052fb102db19dda6c17e6345095177f92cb92b664385b2e7fb1ae611"
+    },
+    {
+      "id": "py-20261212-001",
+      "slug": "audit-text-file-encoding",
+      "title": "Audit text file encoding and line endings",
+      "purpose": "Scan bounded text files for invalid UTF-8, non-UTF-8 encodings, binary-like content, and mixed line endings without emitting file contents or modifying files",
+      "script": "scripts/audit-text-file-encoding.py",
+      "created_at": "2026-12-12",
+      "tags": ["files", "encoding", "line-endings", "validation", "diagnostics"],
+      "dedupe_key": "text-encoding-line-ending-audit",
+      "sha256": "fa1e27da329bf17cf7254463c3fae692986e327a340794194fd240e7028640be"
     }
   ]
 }
