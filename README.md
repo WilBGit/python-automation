@@ -90,6 +90,12 @@ python3 ./scripts/audit-json-duplicate-keys.py ./config --max-files 500 --timeou
 python3 ./scripts/audit-text-file-encoding.py ./project --max-files 500 --timeout 30
 ```
 
+`calculate-service-availability.py` merges overlapping outages for one service and counts only downtime inside the reporting window. Use a CSV with header `start,end` and timestamps such as `2026-01-02T03:15:00Z`.
+
+```bash
+python3 ./scripts/calculate-service-availability.py incidents.csv --start 2026-01-01T00:00:00Z --end 2026-02-01T00:00:00Z
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

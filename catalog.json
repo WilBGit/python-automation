@@ -145,6 +145,17 @@
       "tags": ["files", "encoding", "line-endings", "validation", "diagnostics"],
       "dedupe_key": "text-encoding-line-ending-audit",
       "sha256": "fa1e27da329bf17cf7254463c3fae692986e327a340794194fd240e7028640be"
+    },
+    {
+      "id": "py-20261213-001",
+      "slug": "calculate-service-availability",
+      "title": "Calculate service availability",
+      "purpose": "Merge overlapping incident intervals within a reporting window to calculate unique downtime and service availability",
+      "script": "scripts/calculate-service-availability.py",
+      "created_at": "2026-12-13",
+      "tags": ["availability", "incidents", "downtime", "csv", "reporting"],
+      "dedupe_key": "outage-window-union",
+      "sha256": "6e680eb42e2e394f73dc16dea6b87616c7b0eed7c38902ac482ba800845517d3"
     }
   ]
 }
