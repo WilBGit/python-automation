@@ -156,6 +156,17 @@
       "tags": ["availability", "incidents", "downtime", "csv", "reporting"],
       "dedupe_key": "outage-window-union",
       "sha256": "6e680eb42e2e394f73dc16dea6b87616c7b0eed7c38902ac482ba800845517d3"
+    },
+    {
+      "id": "py-20261214-001",
+      "slug": "audit-docker-base-image-pinning",
+      "title": "Audit Docker base image pinning",
+      "purpose": "Find Dockerfile FROM instructions that omit a tag or use the mutable latest tag, while treating valid SHA-256 digests as pinned and leaving files unchanged",
+      "script": "scripts/audit-docker-base-image-pinning.py",
+      "created_at": "2026-12-14",
+      "tags": ["docker", "containers", "security", "dependencies", "audit"],
+      "dedupe_key": "docker-from-image-tag-audit",
+      "sha256": "2c7cd771743ec4b447a3fb7c183a612274560170482bd3677e516aaac5f50017"
     }
   ]
 }

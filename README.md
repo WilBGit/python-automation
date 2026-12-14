@@ -96,6 +96,12 @@ python3 ./scripts/audit-text-file-encoding.py ./project --max-files 500 --timeou
 python3 ./scripts/calculate-service-availability.py incidents.csv --start 2026-01-01T00:00:00Z --end 2026-02-01T00:00:00Z
 ```
 
+`audit-docker-base-image-pinning.py` finds Dockerfile `FROM` instructions with no tag or the mutable `latest` tag. It reads local files only, treats valid SHA-256 digests as pinned, and reports variable-based image names as unresolved.
+
+```bash
+python3 ./scripts/audit-docker-base-image-pinning.py ./project --max-files 200 --timeout 30
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
