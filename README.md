@@ -102,6 +102,12 @@ python3 ./scripts/calculate-service-availability.py incidents.csv --start 2026-0
 python3 ./scripts/audit-docker-base-image-pinning.py ./project --max-files 200 --timeout 30
 ```
 
+`audit-ssh-client-config.py` flags risky SSH client options such as disabled host-key checking or agent forwarding. It does not expand `Include` files or calculate host-specific effective settings, so review those cases separately.
+
+```bash
+python3 ./scripts/audit-ssh-client-config.py --file ./ssh_config
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
