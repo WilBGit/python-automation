@@ -108,6 +108,12 @@ python3 ./scripts/audit-docker-base-image-pinning.py ./project --max-files 200 -
 python3 ./scripts/audit-ssh-client-config.py --file ./ssh_config
 ```
 
+`audit-git-submodule-paths.py` parses a local `.gitmodules` file and reports missing or duplicate settings, unsafe paths, traversal components, and destination collisions. It does not access remotes and never emits submodule URLs.
+
+```bash
+python3 ./scripts/audit-git-submodule-paths.py --file ./.gitmodules --timeout 5
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

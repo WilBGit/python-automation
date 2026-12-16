@@ -178,6 +178,17 @@
       "tags": ["ssh", "security", "configuration", "audit", "client"],
       "dedupe_key": "ssh-client-risky-option-audit",
       "sha256": "6f0f554bd23ada56021fb15525d1958df47cc8d8b6725e652b1475ba35f62efe"
+    },
+    {
+      "id": "py-20261216-001",
+      "slug": "audit-git-submodule-paths",
+      "title": "Audit Git submodule paths",
+      "purpose": "Parse a local .gitmodules file and report missing or duplicate settings, unsafe relative paths, traversal components, and colliding destinations without exposing URLs or accessing remotes",
+      "script": "scripts/audit-git-submodule-paths.py",
+      "created_at": "2026-12-16",
+      "tags": ["git", "submodules", "configuration", "security", "audit"],
+      "dedupe_key": "git-submodule-path-safety-audit",
+      "sha256": "49c7b68d48ffc2dfc7a5961e08ef4d7a23512600b246efbd47045994c6f75268"
     }
   ]
 }
