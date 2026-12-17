@@ -189,6 +189,17 @@
       "tags": ["git", "submodules", "configuration", "security", "audit"],
       "dedupe_key": "git-submodule-path-safety-audit",
       "sha256": "49c7b68d48ffc2dfc7a5961e08ef4d7a23512600b246efbd47045994c6f75268"
+    },
+    {
+      "id": "py-20261217-001",
+      "slug": "find-unresolved-merge-conflicts",
+      "title": "Find unresolved Git merge conflict markers",
+      "purpose": "Scan bounded local UTF-8 text files for complete or incomplete Git conflict-marker blocks and report paths and line numbers without emitting contents, following symlinks, or modifying files",
+      "script": "scripts/find-unresolved-merge-conflicts.py",
+      "created_at": "2026-12-17",
+      "tags": ["git", "merge-conflicts", "developer", "diagnostics", "files"],
+      "dedupe_key": "unresolved-git-merge-conflict-scan",
+      "sha256": "c362a4304806e428d488a5ff2a8fd15709b67c529c1ea61629572d956609f64d"
     }
   ]
 }

@@ -114,6 +114,12 @@ python3 ./scripts/audit-ssh-client-config.py --file ./ssh_config
 python3 ./scripts/audit-git-submodule-paths.py --file ./.gitmodules --timeout 5
 ```
 
+`find-unresolved-merge-conflicts.py` scans bounded UTF-8 text files for complete or incomplete Git conflict blocks and reports file paths and line numbers without emitting contents or changing files.
+
+```bash
+python3 ./scripts/find-unresolved-merge-conflicts.py --root ./project --max-files 5000 --timeout 30
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
