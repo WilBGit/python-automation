@@ -200,6 +200,17 @@
       "tags": ["git", "merge-conflicts", "developer", "diagnostics", "files"],
       "dedupe_key": "unresolved-git-merge-conflict-scan",
       "sha256": "c362a4304806e428d488a5ff2a8fd15709b67c529c1ea61629572d956609f64d"
+    },
+    {
+      "id": "py-20261218-001",
+      "slug": "validate-semver-versions",
+      "title": "Validate Semantic Versioning strings",
+      "purpose": "Validate exact Semantic Versioning 2.0.0 strings supplied on the command line or in a bounded local file without modifying files or echoing version values",
+      "script": "scripts/validate-semver-versions.py",
+      "created_at": "2026-12-18",
+      "tags": ["semver", "versions", "validation", "developer", "release"],
+      "dedupe_key": "semantic-version-string-validation",
+      "sha256": "aae8470d706734e6e982e408ae9551aba87fcc1db83c2ef992378ffe80872fa8"
     }
   ]
 }

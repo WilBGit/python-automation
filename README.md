@@ -120,6 +120,13 @@ python3 ./scripts/audit-git-submodule-paths.py --file ./.gitmodules --timeout 5
 python3 ./scripts/find-unresolved-merge-conflicts.py --root ./project --max-files 5000 --timeout 30
 ```
 
+`validate-semver-versions.py` checks exact SemVer 2.0.0 strings from arguments or a UTF-8 file. It reports invalid line numbers without echoing version values or modifying input.
+
+```bash
+python3 ./scripts/validate-semver-versions.py 1.2.3 2.0.0-rc.1+build.4
+python3 ./scripts/validate-semver-versions.py --file=./release-versions.txt
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
