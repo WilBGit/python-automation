@@ -133,6 +133,12 @@ python3 ./scripts/validate-semver-versions.py --file=./release-versions.txt
 python3 ./scripts/audit-gitignore-coverage.py ./project --timeout 10
 ```
 
+`audit-python-requirements-pinning.py` reports unversioned, range-based, and direct-reference dependencies in bounded `requirements*.txt` and `constraints*.txt` files. It does not access package indexes or modify files.
+
+```bash
+python3 ./scripts/audit-python-requirements-pinning.py ./project --timeout 30
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

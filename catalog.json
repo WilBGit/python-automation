@@ -222,6 +222,17 @@
       "tags": ["git", "gitignore", "generated-files", "developer", "audit"],
       "dedupe_key": "gitignore-untracked-generated-artifact-audit",
       "sha256": "014cd8349ccb7726f5729f6eca11e3a4ca8a18252030a36240b2bf9080ce2a02"
+    },
+    {
+      "id": "py-20261223-001",
+      "slug": "audit-python-requirements-pinning",
+      "title": "Audit Python requirement version pinning",
+      "purpose": "Scan bounded requirements and constraints files and report dependencies that are not exactly pinned without accessing package indexes or changing files",
+      "script": "scripts/audit-python-requirements-pinning.py",
+      "created_at": "2026-12-23",
+      "tags": ["python", "requirements", "dependencies", "security", "audit"],
+      "dedupe_key": "python-requirement-exact-pinning-audit",
+      "sha256": "b8a1ead71a156a055eef6b628d1b7d0034454ca0dda8fb7e1c15e9ef3f6b024e"
     }
   ]
 }
