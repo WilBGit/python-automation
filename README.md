@@ -127,6 +127,12 @@ python3 ./scripts/validate-semver-versions.py 1.2.3 2.0.0-rc.1+build.4
 python3 ./scripts/validate-semver-versions.py --file=./release-versions.txt
 ```
 
+`audit-gitignore-coverage.py` checks Git status for common untracked generated artifacts such as `dist`, `build`, `target`, and `node_modules` paths. It does not read file contents, access remotes, or modify the work tree.
+
+```bash
+python3 ./scripts/audit-gitignore-coverage.py ./project --timeout 10
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

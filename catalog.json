@@ -211,6 +211,17 @@
       "tags": ["semver", "versions", "validation", "developer", "release"],
       "dedupe_key": "semantic-version-string-validation",
       "sha256": "aae8470d706734e6e982e408ae9551aba87fcc1db83c2ef992378ffe80872fa8"
+    },
+    {
+      "id": "py-20261222-001",
+      "slug": "audit-gitignore-coverage",
+      "title": "Audit Git ignore coverage for generated artifacts",
+      "purpose": "Inspect a local Git work tree and report obvious untracked generated artifacts that are not covered by Git ignore rules without reading file contents, accessing remotes, or modifying the repository",
+      "script": "scripts/audit-gitignore-coverage.py",
+      "created_at": "2026-12-22",
+      "tags": ["git", "gitignore", "generated-files", "developer", "audit"],
+      "dedupe_key": "gitignore-untracked-generated-artifact-audit",
+      "sha256": "014cd8349ccb7726f5729f6eca11e3a4ca8a18252030a36240b2bf9080ce2a02"
     }
   ]
 }
