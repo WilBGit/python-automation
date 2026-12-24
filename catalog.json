@@ -11,7 +11,12 @@
       "purpose": "Find duplicate files by size and SHA-256 and move extra copies to a review folder only when explicitly requested",
       "script": "scripts/deduplicate-downloads.py",
       "created_at": "2026-11-30",
-      "tags": ["files", "hashing", "deduplication", "safe-cleanup"],
+      "tags": [
+        "files",
+        "hashing",
+        "deduplication",
+        "safe-cleanup"
+      ],
       "sha256": "024d07fab4f24165e05be0f47f7f955fd7c817fc742d46892fe6130426156f23"
     },
     {
@@ -21,7 +26,12 @@
       "purpose": "Report branch, working-tree, and upstream status for local Git repositories without fetching or changing them",
       "script": "scripts/audit-local-git-repositories.py",
       "created_at": "2026-12-01",
-      "tags": ["git", "developer", "reporting", "repository"],
+      "tags": [
+        "git",
+        "developer",
+        "reporting",
+        "repository"
+      ],
       "dedupe_key": "local-git-health-audit",
       "sha256": "2d1ca6d44bb6eb39ed6fa844ab2cb52fc02755b8fb46424b8d535dd10cc10347"
     },
@@ -32,7 +42,12 @@
       "purpose": "Scan a directory tree for dangling symbolic links and report their targets without modifying files",
       "script": "scripts/find-broken-symbolic-links.py",
       "created_at": "2026-12-02",
-      "tags": ["files", "symlinks", "diagnostics", "reporting"],
+      "tags": [
+        "files",
+        "symlinks",
+        "diagnostics",
+        "reporting"
+      ],
       "dedupe_key": "dangling-symlink-scan",
       "sha256": "bef59f497f1001e02faf431dea91f1fbd74390ad8c0dfa144ad7152b2973b8bc"
     },
@@ -43,7 +58,12 @@
       "purpose": "Scan a directory without following symlinks and report file counts and byte totals grouped by extension plus the largest files",
       "script": "scripts/summarize-directory-storage.py",
       "created_at": "2026-12-03",
-      "tags": ["files", "storage", "inventory", "reporting"],
+      "tags": [
+        "files",
+        "storage",
+        "inventory",
+        "reporting"
+      ],
       "dedupe_key": "directory-storage-summary",
       "sha256": "6b8e60bf3f26ecd7b4d1e8c88ad79455c8e56f4cbfc6328c962c7f39936c606f"
     },
@@ -54,7 +74,12 @@
       "purpose": "Compare required environment variable names with a .env-style template without exposing variable values",
       "script": "scripts/audit-environment-variables.py",
       "created_at": "2026-12-04",
-      "tags": ["environment", "configuration", "developer", "diagnostics"],
+      "tags": [
+        "environment",
+        "configuration",
+        "developer",
+        "diagnostics"
+      ],
       "dedupe_key": "environment-variable-template-audit",
       "sha256": "6303ba39de924e8d1fc412bf6879c5a01e819bfe90ee2395d1718131791b2349"
     },
@@ -65,7 +90,12 @@
       "purpose": "Scan a directory tree without following symlinks and report files and directories writable by group or everyone without modifying them",
       "script": "scripts/audit-file-permissions.py",
       "created_at": "2026-12-05",
-      "tags": ["files", "permissions", "security", "diagnostics"],
+      "tags": [
+        "files",
+        "permissions",
+        "security",
+        "diagnostics"
+      ],
       "dedupe_key": "group-other-writable-permission-audit",
       "sha256": "fee1e95326fe16c826c17d7907becc02e12503038dcb75012f4eb61e45679184"
     },
@@ -76,7 +106,12 @@
       "purpose": "Compare two JSON documents by structural paths and report added, removed, and changed types without emitting configuration values",
       "script": "scripts/compare-json-configurations.py",
       "created_at": "2026-12-06",
-      "tags": ["json", "configuration", "developer", "diagnostics"],
+      "tags": [
+        "json",
+        "configuration",
+        "developer",
+        "diagnostics"
+      ],
       "dedupe_key": "json-configuration-structural-diff",
       "sha256": "5daf3a1aa35016953117ef07197f557614cdeff807a0d5cf7cf73462200acede"
     },
@@ -87,7 +122,12 @@
       "purpose": "Inspect ZIP central-directory metadata for unsafe paths, duplicate entries, encryption, and suspicious extraction sizes without reading or extracting archive contents",
       "script": "scripts/audit-zip-archives.py",
       "created_at": "2026-12-07",
-      "tags": ["zip", "archives", "security", "files"],
+      "tags": [
+        "zip",
+        "archives",
+        "security",
+        "files"
+      ],
       "dedupe_key": "zip-archive-safety-audit",
       "sha256": "05a181250796f96d2260536d4c42758137c664959e8b970efd56a01b94cad224"
     },
@@ -98,7 +138,12 @@
       "purpose": "Inspect SQLite tables, views, columns, indexes, and optional row counts through a read-only connection without emitting table values or changing the database",
       "script": "scripts/audit-sqlite-database-schema.py",
       "created_at": "2026-12-08",
-      "tags": ["sqlite", "database", "schema", "diagnostics"],
+      "tags": [
+        "sqlite",
+        "database",
+        "schema",
+        "diagnostics"
+      ],
       "dedupe_key": "sqlite-schema-audit",
       "sha256": "128e8a305b61177bed8532b969b19b4f3a3720a9ee8caeebf2e55381e5c5609d"
     },
@@ -109,7 +154,13 @@
       "purpose": "Check local Markdown link targets and heading anchors without making network requests or modifying files",
       "script": "scripts/audit-markdown-links.py",
       "created_at": "2026-12-09",
-      "tags": ["markdown", "links", "documentation", "developer", "validation"],
+      "tags": [
+        "markdown",
+        "links",
+        "documentation",
+        "developer",
+        "validation"
+      ],
       "dedupe_key": "markdown-local-link-audit",
       "sha256": "1fe54250db3d490f867c50144c057ba7a882f0f10bc8c863678ac3fbccc09d84"
     },
@@ -120,7 +171,13 @@
       "purpose": "Scan bounded text files for common secret-like patterns and report only paths, line numbers, and detector names without emitting values",
       "script": "scripts/scan-text-secrets.py",
       "created_at": "2026-12-10",
-      "tags": ["security", "secrets", "files", "scanning", "diagnostics"],
+      "tags": [
+        "security",
+        "secrets",
+        "files",
+        "scanning",
+        "diagnostics"
+      ],
       "dedupe_key": "text-secret-pattern-scan",
       "sha256": "92360e4f189e28770dcf194b43cdda3aade3d3158d89438cc751a3bf26560967"
     },
@@ -131,7 +188,13 @@
       "purpose": "Parse bounded JSON files and report repeated object keys without emitting JSON values or modifying files",
       "script": "scripts/audit-json-duplicate-keys.py",
       "created_at": "2026-12-11",
-      "tags": ["json", "validation", "data-quality", "configuration", "diagnostics"],
+      "tags": [
+        "json",
+        "validation",
+        "data-quality",
+        "configuration",
+        "diagnostics"
+      ],
       "dedupe_key": "json-duplicate-key-audit",
       "sha256": "83a3536a052fb102db19dda6c17e6345095177f92cb92b664385b2e7fb1ae611"
     },
@@ -142,7 +205,13 @@
       "purpose": "Scan bounded text files for invalid UTF-8, non-UTF-8 encodings, binary-like content, and mixed line endings without emitting file contents or modifying files",
       "script": "scripts/audit-text-file-encoding.py",
       "created_at": "2026-12-12",
-      "tags": ["files", "encoding", "line-endings", "validation", "diagnostics"],
+      "tags": [
+        "files",
+        "encoding",
+        "line-endings",
+        "validation",
+        "diagnostics"
+      ],
       "dedupe_key": "text-encoding-line-ending-audit",
       "sha256": "fa1e27da329bf17cf7254463c3fae692986e327a340794194fd240e7028640be"
     },
@@ -153,7 +222,13 @@
       "purpose": "Merge overlapping incident intervals within a reporting window to calculate unique downtime and service availability",
       "script": "scripts/calculate-service-availability.py",
       "created_at": "2026-12-13",
-      "tags": ["availability", "incidents", "downtime", "csv", "reporting"],
+      "tags": [
+        "availability",
+        "incidents",
+        "downtime",
+        "csv",
+        "reporting"
+      ],
       "dedupe_key": "outage-window-union",
       "sha256": "6e680eb42e2e394f73dc16dea6b87616c7b0eed7c38902ac482ba800845517d3"
     },
@@ -164,7 +239,13 @@
       "purpose": "Find Dockerfile FROM instructions that omit a tag or use the mutable latest tag, while treating valid SHA-256 digests as pinned and leaving files unchanged",
       "script": "scripts/audit-docker-base-image-pinning.py",
       "created_at": "2026-12-14",
-      "tags": ["docker", "containers", "security", "dependencies", "audit"],
+      "tags": [
+        "docker",
+        "containers",
+        "security",
+        "dependencies",
+        "audit"
+      ],
       "dedupe_key": "docker-from-image-tag-audit",
       "sha256": "2c7cd771743ec4b447a3fb7c183a612274560170482bd3677e516aaac5f50017"
     },
@@ -175,7 +256,13 @@
       "purpose": "Scan a local OpenSSH client configuration for risky forwarding, host-key, and local-command directives without expanding included files or modifying the configuration",
       "script": "scripts/audit-ssh-client-config.py",
       "created_at": "2026-12-15",
-      "tags": ["ssh", "security", "configuration", "audit", "client"],
+      "tags": [
+        "ssh",
+        "security",
+        "configuration",
+        "audit",
+        "client"
+      ],
       "dedupe_key": "ssh-client-risky-option-audit",
       "sha256": "6f0f554bd23ada56021fb15525d1958df47cc8d8b6725e652b1475ba35f62efe"
     },
@@ -186,7 +273,13 @@
       "purpose": "Parse a local .gitmodules file and report missing or duplicate settings, unsafe relative paths, traversal components, and colliding destinations without exposing URLs or accessing remotes",
       "script": "scripts/audit-git-submodule-paths.py",
       "created_at": "2026-12-16",
-      "tags": ["git", "submodules", "configuration", "security", "audit"],
+      "tags": [
+        "git",
+        "submodules",
+        "configuration",
+        "security",
+        "audit"
+      ],
       "dedupe_key": "git-submodule-path-safety-audit",
       "sha256": "49c7b68d48ffc2dfc7a5961e08ef4d7a23512600b246efbd47045994c6f75268"
     },
@@ -197,7 +290,13 @@
       "purpose": "Scan bounded local UTF-8 text files for complete or incomplete Git conflict-marker blocks and report paths and line numbers without emitting contents, following symlinks, or modifying files",
       "script": "scripts/find-unresolved-merge-conflicts.py",
       "created_at": "2026-12-17",
-      "tags": ["git", "merge-conflicts", "developer", "diagnostics", "files"],
+      "tags": [
+        "git",
+        "merge-conflicts",
+        "developer",
+        "diagnostics",
+        "files"
+      ],
       "dedupe_key": "unresolved-git-merge-conflict-scan",
       "sha256": "c362a4304806e428d488a5ff2a8fd15709b67c529c1ea61629572d956609f64d"
     },
@@ -208,7 +307,13 @@
       "purpose": "Validate exact Semantic Versioning 2.0.0 strings supplied on the command line or in a bounded local file without modifying files or echoing version values",
       "script": "scripts/validate-semver-versions.py",
       "created_at": "2026-12-18",
-      "tags": ["semver", "versions", "validation", "developer", "release"],
+      "tags": [
+        "semver",
+        "versions",
+        "validation",
+        "developer",
+        "release"
+      ],
       "dedupe_key": "semantic-version-string-validation",
       "sha256": "aae8470d706734e6e982e408ae9551aba87fcc1db83c2ef992378ffe80872fa8"
     },
@@ -219,7 +324,13 @@
       "purpose": "Inspect a local Git work tree and report obvious untracked generated artifacts that are not covered by Git ignore rules without reading file contents, accessing remotes, or modifying the repository",
       "script": "scripts/audit-gitignore-coverage.py",
       "created_at": "2026-12-22",
-      "tags": ["git", "gitignore", "generated-files", "developer", "audit"],
+      "tags": [
+        "git",
+        "gitignore",
+        "generated-files",
+        "developer",
+        "audit"
+      ],
       "dedupe_key": "gitignore-untracked-generated-artifact-audit",
       "sha256": "014cd8349ccb7726f5729f6eca11e3a4ca8a18252030a36240b2bf9080ce2a02"
     },
@@ -230,9 +341,31 @@
       "purpose": "Scan bounded requirements and constraints files and report dependencies that are not exactly pinned without accessing package indexes or changing files",
       "script": "scripts/audit-python-requirements-pinning.py",
       "created_at": "2026-12-23",
-      "tags": ["python", "requirements", "dependencies", "security", "audit"],
+      "tags": [
+        "python",
+        "requirements",
+        "dependencies",
+        "security",
+        "audit"
+      ],
       "dedupe_key": "python-requirement-exact-pinning-audit",
       "sha256": "b8a1ead71a156a055eef6b628d1b7d0034454ca0dda8fb7e1c15e9ef3f6b024e"
+    },
+    {
+      "id": "py-20261224-001",
+      "slug": "calculate-pip-version-trend",
+      "title": "Calculate pip version trends",
+      "purpose": "Calculate pip version trends across Python projects and report version gaps",
+      "script": "scripts/calculate-pip-version-trend.py",
+      "created_at": "2026-12-24",
+      "tags": [
+        "python",
+        "pip",
+        "versions",
+        "trends"
+      ],
+      "dedupe_key": "pip-version-trend-calculation",
+      "sha256": "1a82220fc2a862945921439b51d4f6339286fb386fe63ab59d729994723a66ea"
     }
   ]
 }
