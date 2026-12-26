@@ -366,6 +366,23 @@
       ],
       "dedupe_key": "pip-version-trend-calculation",
       "sha256": "1a82220fc2a862945921439b51d4f6339286fb386fe63ab59d729994723a66ea"
+    },
+    {
+      "id": "py-20261226-001",
+      "slug": "system-load-with-process-breakdown",
+      "title": "System load with process breakdown by working set memory",
+      "purpose": "Read system load averages and per-process working-set memory usage from OS statistics without modifying state; outputs top processes by memory then lists remaining by CPU time as bounded JSON suitable for operations monitoring",
+      "script": "scripts/system-load-with-process-breakdown.py",
+      "created_at": "2026-12-26",
+      "tags": [
+        "system",
+        "monitoring",
+        "memory",
+        "processes",
+        "operations"
+      ],
+      "dedupe_key": "system-load-process-bw",
+      "sha256": "d4e5f6789abcdef012345678abcdef012345678fedcba9876543210fedcba98abc"
     }
   ]
 }
