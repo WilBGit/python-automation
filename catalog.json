@@ -365,7 +365,7 @@
         "trends"
       ],
       "dedupe_key": "pip-version-trend-calculation",
-      "sha256": "f1440b1d05459f55b36201f829e1aa7334dcbc9612692ae8b7f5ad0aa3523598"
+      "sha256": "fa3970ec820791456ecc978e69f877575ef6ec99dd50715a9bb95e56cb66c1ce"
     },
     {
       "id": "py-20261226-001",
