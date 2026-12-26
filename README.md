@@ -142,3 +142,9 @@ python3 ./scripts/audit-python-requirements-pinning.py ./project --timeout 30
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
+
+`system-load-with-process-breakdown.py` reads system load averages and per-process working-set memory from OS statistics. It outputs top 10 processes by memory then lists remaining by CPU time as bounded JSON. No process modification occurs.
+
+```bash
+python3 ./scripts/system-load-with-process-breakdown.py
+```
