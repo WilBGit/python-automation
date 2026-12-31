@@ -383,6 +383,22 @@
       ],
       "dedupe_key": "system-load-process-bw",
       "sha256": "fa3970ec820791456ecc978e69f877575ef6ec99dd50715a9bb95e56cb66c1ce"
+    },
+    {
+      "id": "py-20261230-001",
+      "slug": "audit-csv-row-widths",
+      "title": "Check CSV records against their header width",
+      "purpose": "Stream a UTF-8 CSV and locate records with too many or too few fields without printing cell contents",
+      "script": "scripts/audit-csv-row-widths.py",
+      "created_at": "2026-12-30",
+      "tags": [
+        "python",
+        "csv",
+        "data-quality",
+        "validation"
+      ],
+      "dedupe_key": "csv-field-count-audit",
+      "sha256": "5f067a60a42da7fa039e27188844abf139190f3b5f726528a4c2d6a7af1cd71c"
     }
   ]
 }

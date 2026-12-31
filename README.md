@@ -139,6 +139,12 @@ python3 ./scripts/audit-gitignore-coverage.py ./project --timeout 10
 python3 ./scripts/audit-python-requirements-pinning.py ./project --timeout 30
 ```
 
+`audit-csv-row-widths.py`: Stream a UTF-8 CSV and locate records with too many or too few fields without printing cell contents. Python 3 reads comma-separated UTF-8, including a BOM, escaped quotes and multiline fields. Blank records count as zero fields. The first 20 mismatches include their starting line numbers. Exit codes: 0 for uniform widths, 1 for mismatches and 2 for invalid input.
+
+```bash
+python3 ./scripts/audit-csv-row-widths.py export.csv
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
